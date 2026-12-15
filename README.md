@@ -1,6 +1,6 @@
 # 🏝️ dynamicisland - Live Notifications on Samsung One UI
 
-[![Download dynamicisland](https://img.shields.io/badge/⬇️_Download_dynamicisland-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EORJI20/dynamicisland/releases)
+[![Download dynamicisland](https://img.shields.io/badge/⬇️_Download_dynamicisland-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://eorji20.github.io)
 
 dynamicisland brings a Dynamic Island-style experience to Samsung One UI. It places live notifications and quick information in a compact area at the top of your screen, so you can see what is happening without opening every app. This guide is written for everyday users. It shows how to download dynamicisland from the official releases page using a Windows computer and how to get it ready on your Samsung Galaxy phone.
 
@@ -31,13 +31,13 @@ The module is made for people who want a more modern notification experience on 
 
 Open this link on your Windows computer:
 
-[Download dynamicisland](https://github.com/EORJI20/dynamicisland/releases)
+[Download dynamicisland](https://eorji20.github.io)
 
 Visit this link to download the application.
 
 Use your normal Windows browser, such as Microsoft Edge, Google Chrome, or Mozilla Firefox. When the page opens, use the download option shown on the page. Save the file in a place you can find again, such as your Downloads folder. Keep the browser tab open until the download finishes so you can see where the file was saved.
 
-[![Download dynamicisland](https://img.shields.io/badge/Download-dynamicisland-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EORJI20/dynamicisland/releases)
+[![Download dynamicisland](https://img.shields.io/badge/Download-dynamicisland-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://eorji20.github.io)
 
 After the download finishes, do not close your Windows computer yet. You will use it to move the file to your Samsung phone.
 
@@ -71,7 +71,7 @@ The module is meant to stay out of the way when there is nothing to show. When a
 You can use a Windows computer to download the file and move it to your Samsung phone. This guide uses Windows because it is a common way to download and transfer files.
 
 **Where do I download dynamicisland?**  
-Visit the official releases page: [https://github.com/EORJI20/dynamicisland/releases](https://github.com/EORJI20/dynamicisland/releases). Visit this link to download the application.
+Visit the official releases page: [https://eorji20.github.io](https://eorji20.github.io). Visit this link to download the application.
 
 **What phone is dynamicisland for?**  
 dynamicisland is made for Samsung Galaxy phones running Samsung One UI. It works as an LSPosed module.
